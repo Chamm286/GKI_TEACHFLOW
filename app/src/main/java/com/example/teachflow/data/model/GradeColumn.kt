@@ -1,11 +1,8 @@
-package com.example.teachflow.data.model
+﻿package com.example.teachflow.data.model
 
 data class GradeColumn(
     val id: String = "",
-    val classId: String = "",
-    val columnName: String = "",
-    val columnType: String = "",
-    val weight: Int = 1,
-    val displayOrder: Int = 0,
-    val maxScore: Int = 10
+    val name: String = "",
+    val weight: Float = 1f,
+    val classId: String = ""
 )
